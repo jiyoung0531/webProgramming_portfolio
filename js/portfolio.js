@@ -14,3 +14,11 @@ const menu = document.getElementById('menu');
 hamburgerBtn.addEventListener('click', () => {
 menu.classList.toggle('active');
 });
+
+const cards = document.querySelectorAll('.projectCard');
+
+cards.forEach((card) => {
+    card.addEventListener('click', ()=> {
+        card.classList.toggle('open');
+    });
+});

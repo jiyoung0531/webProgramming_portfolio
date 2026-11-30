@@ -1,4 +1,18 @@
-[AI 사용 서약]
+[1. 깃허브 주소]
+https://github.com/jiyoung0531/webProgramming_portfolio
+
+
+[2. 사용한 속성(강의 자료 밖)]
+scroll-snap-type: x mandatory;
+scroll-snap-align: start;
+
+background-image: 
+  linear-gradient(rgba(255,255,255,0.2),rgba(255,255,255,0.2)),
+
+<pre> 태그: 코드에 쓴 띄어쓰기와 줄바꿈을 그대로 화면에 보여줌 
+
+
+[3. AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude, Gemini, Copilot 등)를
 사용하지 않고 직접 작성했습니다.
 참고한 자료는 아래 "참고 사이트"에 모두 적었으며,
@@ -6,14 +20,4 @@
 
 학번: 2024100796
 이름: 박지영
-날짜: 2026 . 11. 28
-
-
-
-scroll-snap-type: x mandatory;
- scroll-snap-align: start;
-
-  background-image: 
-    linear-gradient(rgba(255,255,255,0.2),rgba(255,255,255,0.2)),
-
- 
+날짜: 2026 . 11. 30
