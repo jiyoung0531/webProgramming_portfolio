@@ -8,9 +8,8 @@ scroll-snap-align: start;
 
 background-image: 
   linear-gradient(rgba(255,255,255,0.2),rgba(255,255,255,0.2)),
-
-<pre> 태그: 코드에 쓴 띄어쓰기와 줄바꿈을 그대로 화면에 보여줌 
-
+  
+.menu .submenu li:not(:last-child)
 
 [3. AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude, Gemini, Copilot 등)를

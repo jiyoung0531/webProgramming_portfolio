@@ -38,9 +38,9 @@ body{
     border-radius: 3px;
 }
 
-.menu li {
-    width: 100%;
-    border-bottom: 1px solid rgba(175, 175, 175, 0.15); 
+.logo, #mode{
+    flex-shrink: 0;
+    white-space: nowrap;
 }
 
 .menu.active {
@@ -112,6 +112,7 @@ body{
     border-radius: 30px;
     Padding: 30px;
     box-sizing: border-box;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
 }
 
 .box1 p{
@@ -119,6 +120,14 @@ body{
     margin: 0 0 16px;
     font-size: 20px;
     font-weight: 600;
+    word-break: keep-all;
+    color: #1F2A1F;
+}
+
+.box1 strong{
+    font-weight: 700;
+    background-color: rgba(225,225,225,0.3);
+    border-radius: 5px;
 }
 
 .box2>div{
@@ -173,6 +182,7 @@ body{
     height: 300px;
     width: auto;
     border-radius: 30px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
 }
 
 .dark{
@@ -261,6 +271,39 @@ body{
     font-weight: 500;
     font-size: 18px;
 }
+
+.sub.open .submenu{
+    display: block;
+}
+
+.sub{
+    position: relative;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    background-color: white;
+    color:gray;
+    padding: 20px;
+    box-sizing: border-box;
+    gap: 15px;
+    list-style: none;
+    transform: translateX(-50%);
+}
+
+.menu .submenu a{
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.menu .submenu li:not(:last-child){
+    border-bottom: 1px solid rgba(175, 175, 175, 1);
+}
+
 @media (max-width: 768px){
     .projectCard{
         width: 80%;                

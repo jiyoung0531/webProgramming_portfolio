@@ -22,3 +22,24 @@ cards.forEach((card) => {
         card.classList.toggle('open');
     });
 });
+
+const subMenus = document.querySelectorAll('.sub');
+subMenus.forEach((item) => {
+   const link = item.querySelector('a');
+   link.addEventListener('click', (e) => {
+       e.preventDefault();
+       subMenus.forEach((other) => {
+              if(other !== item){
+                  other.classList.remove('open');       
+       }});
+       item.classList.toggle('open');
+   });
+});
+
+document.addEventListener('click', (e) => {
+    if(!e.target.closest('.sub')){
+        subMenus.forEach((item) => {
+            item.classList.remove('open');
+        });
+    }
+});
