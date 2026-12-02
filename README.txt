@@ -3,13 +3,13 @@ https://github.com/jiyoung0531/webProgramming_portfolio
 
 
 [2. 사용한 속성(강의 자료 밖)]
-scroll-snap-type: x mandatory;
-scroll-snap-align: start;
 
-background-image: 
-  linear-gradient(rgba(255,255,255,0.2),rgba(255,255,255,0.2)),
-  
-.menu .submenu li:not(:last-child)
+- scroll-snap-type: x mandatory;
+- scroll-snap-align: start;
+- background-image: 
+   linear-gradient(rgba(255,255,255,0.2),rgba(255,255,255,0.2)),
+- .menu .submenu li:not(:last-child)
+- AOS 라이브러리 사용 --> <div data-aos="flip-right"></div>
 
 [3. AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude, Gemini, Copilot 등)를

@@ -43,3 +43,7 @@ document.addEventListener('click', (e) => {
         });
     }
 });
+
+AOS.init({
+    duration: 1000
+});
