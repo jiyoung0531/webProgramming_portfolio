@@ -11,7 +11,11 @@ https://github.com/jiyoung0531/webProgramming_portfolio
 - .menu .submenu li:not(:last-child)
 - AOS 라이브러리 사용 --> <div data-aos="flip-right"></div>
 
-[3. AI 사용 서약]
+[3. 이미지]
+- 오리 (duck.png) : 클로드로 생성한 픽셀 이미지
+- 물 (sky_water.png) : 클로드로 생성한 픽셀 이미지
+
+[4. AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude, Gemini, Copilot 등)를
 사용하지 않고 직접 작성했습니다.
 참고한 자료는 아래 "참고 사이트"에 모두 적었으며,

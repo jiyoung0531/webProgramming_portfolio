@@ -1,139 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>2024100796_박지영_포트폴리오</title>
-    <link rel="stylesheet" href="./css/portfolio.css">
+    <link rel="stylesheet" href="./css/portfolio.css" />
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
     <script src="./js/portfolio.js" defer></script>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-</head>
-<body>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <img src="./img/leaf.png" alt="연잎" class="leaf1" />
+    <img src="./img/leaf.png" alt="연잎" class="leaf2" />
+    <img src="./img/leaf.png" alt="연잎" class="leaf3" />
+    <img src="./img/leaf.png" alt="연잎" class="leaf4" />
+
     <header>
-        <nav class="navbar">
-            <div class="logo">박지영</div>
-            <ul class="menu" id="menu">
-                <li><a href="">Hero</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li class="sub">
-                    <a href="#project">Project</a>
-                    <ul class="submenu">
-                        <li><a href="#project1">몽글</a></li>
-                        <li><a href="#project2">AURA</a></li>
-                        <li><a href="#project3">DUTCH-TRIP</a></li>
-                        <li><a href="#project4">RE:PILL</a></li>
-                        <li><a href="#project5">Seon-yul</a></li>
-                    </ul>
-                </li>
-                <li><a href="#contact">Contact</a></li>
-                <li><button id="mode">다크모드</button></li>
+      <nav class="navbar">
+        <a href="#home" class="logo"
+          ><img src="./img/duck.png" alt="로고" />박지영</a
+        >
+        <ul class="menu" id="menu">
+          <li><a href="#home" data-page="home">Hero</a></li>
+          <li><a href="#about" data-page="about">About</a></li>
+          <li><a href="#skills" data-page="skills">Skills</a></li>
+          <li class="sub">
+            <a href="#project" data-page="project" class="subToggle">Project</a>
+            <ul class="submenu">
+              <li><a href="#project">전체보기</a></li>
+              <li><a href="#project1">몽글</a></li>
+              <li><a href="#project2">AURA</a></li>
+              <li><a href="#project3">DUTCH-TRIP</a></li>
+              <li><a href="#project4">RE:PILL</a></li>
+              <li><a href="#project5">Seon-yul</a></li>
             </ul>
-            <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
-            <span></span>
-            <span></span>
-            <span></span>
+          </li>
+          <li><a href="#contact" data-page="contact">Contact</a></li>
+          <li><button id="mode">다크모드</button></li>
+        </ul>
+        <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
-        </nav>
+      </nav>
     </header>
-    <div class="Hero">
+
+    <main class="stage">
+      <div class="bubble" id="bubble">
+      <span class="tail"></span>
+
+      <section id="hero" class="Hero">
         <div class="HeroText">
-            <div class="intro">
-                <h2>박지영</h2>
-                <h3>도전을 두려워하지 않는 컴퓨터공학부 학생입니다.</h3>
-                <h3>시작은 느려도 끝은 그렇지 않도록 늘 노력합니다.</h3>
-            </div>
+          <span class="talk">꽥! 반가워요</span>
+          <div class="intro">
+            <h2>박지영</h2>
+            <h3>도전을 두려워하지 않는 컴퓨터공학부 학생입니다.</h3>
+            <h3>시작은 느려도 끝은 그렇지 않도록 늘 노력합니다.</h3>
+          </div>
+          <div class="btn">
+            <a href="#about" class="pbtn">저를 소개할게요</a>
+            <a href="#project" class="pbtn">프로젝트 구경하기</a>
+          </div>
         </div>
-    </div>
-    <div class="About" id="about" >
+      </section>
+
+      <section id="about" class="About">
+        <span class="talk">제 이야기에요 꽥~!</span>
         <h2 class="sectionTitle">About Me</h2>
         <div class="AboutBox">
-            <div class="box1">
-                <p>안녕하세요, 컴퓨터공학부 소프트웨어전공 박지영입니다.</p>
-                <p>저는 <strong>체육 전공에서 컴퓨터공학으로 전과</strong>했습니다. 처음 코드를 배울 때 남들보다 느리다고 느낄 때가 많았지만, 속도보다 <strong>꾸준함</strong>을 택했습니다. 모르는 건 끝까지 붙잡고, 어제보다 조금이라도 성정하기 위해 노력합니다.</p>
-                <p>운동을 좋아했던 경험을 살려, <strong>건강과 노인 체육</strong>처럼 사람들의 일상에 실제로 도움이 되는 서비스를 만드는 개발자가 되고싶습니다.</p>
-            </div>
-            <div class="box2">
-                <img src="./img/prof.jpg" alt="내얼굴" class="my">
-                <div>전공: 컴퓨터공학부 소프트웨어전공</div>
-            </div>
+          <div class="box1">
+            <p>안녕하세요, 컴퓨터공학부 소프트웨어전공 박지영입니다.</p>
+            <p>
+              저는 <strong>체육 전공에서 컴퓨터공학으로 전과</strong>했습니다.
+              처음 코드를 배울 때 남들보다 느리다고 느낄 때가 많았지만, 속도보다
+              <strong>꾸준함</strong>을 택했습니다. 모르는 건 끝까지 붙잡고,
+              어제보다 조금이라도 성정하기 위해 노력합니다.
+            </p>
+            <p>
+              운동을 좋아했던 경험을 살려, <strong>건강과 노인 체육</strong>처럼
+              사람들의 일상에 실제로 도움이 되는 서비스를 만드는 개발자가
+              되고싶습니다.
+            </p>
+          </div>
+          <div class="box2">
+            <img src="./img/prof.jpg" alt="내얼굴" class="my" />
+            <div>전공: 컴퓨터공학부 소프트웨어전공</div>
+          </div>
         </div>
-    </div>
-    <div class="Skills" id="skills">
+      </section>
+
+      <section id="skills" class="Skills">
+        <span class="talk">꽥! 제가 해본 것들이에요</span>
         <h2 class="sectionTitle">Skills</h2>
         <div class="tool">
-            <div class="box3_1">HTML|CSS|JS
-                <img src="./img/html.png" alt="html사진">
-            </div>
-            <div class="box3_2">C언어
-                <img src="./img/c.png" alt="c언어">
-            </div>
-            <div class="box3_3">React
-                <img src="./img/react.png" alt="리액트">
-            </div>
+          <div class="box3_1">
+            HTML|CSS|JS
+            <img src="./img/html.png" alt="html사진" />
+          </div>
+          <div class="box3_2">
+            C언어
+            <img src="./img/c.png" alt="c언어" />
+          </div>
+          <div class="box3_3">
+            React
+            <img src="./img/react.png" alt="리액트" />
+          </div>
         </div>
-    </div>
-    <div class="Projects" id="project">
+      </section>
+
+      <section class="Projects" id="project">
+        <span class="talk">꽥! 제가 만든 것들이에요</span>
         <h2 class="sectionTitle">Project</h2>
         <h3>카드를 눌러 프로젝트 설명을 확인해 보세요</h3>
         <div class="projectList">
-            <div class="projectCard" id="project1" data-aos="flip-right">
-                <img src="./img/project1.png" alt="첫번째 프로젝트" class="one">
-                <div class="info">
-                    <h2>몽글</h2>
-                    <p>[간지톤]<br>기한: 2026.10 ~ 2026.11</p>
-                    <p>: 관계 갈등 이후 정서적 회복과 대처 선택을 지원하는 캐릭터 기반 
-                        디지털 정서 웰빙 서비스
-                    </p>
-                </div>
-                <h3>몽글</h3>
+          <div class="projectCard" id="project1" data-aos="flip-right">
+            <img src="./img/project1.png" alt="첫번째 프로젝트" class="one" />
+            <div class="info">
+              <h2>몽글</h2>
+              <p>[간지톤]<br />기한: 2026.10 ~ 2026.11</p>
+              <p>
+                : 관계 갈등 이후 정서적 회복과 대처 선택을 지원하는 캐릭터 기반
+                디지털 정서 웰빙 서비스
+              </p>
             </div>
-            <div class="projectCard" id="project2" data-aos="flip-right" data-aos-delay="150">
-                <img src="./img/project2.png" alt="두번째 프로젝트" class="two">
-                <div class="info">
-                    <h2>AURA</h2>
-                    <p>[대학 연합 중앙해커톤]<br>기한: 2026.7 ~ 2026.9</p>
-                    <p>: AI 비스포크 인터랙티브 미러 & O2O 플랫폼</p>
-                </div>
-                <h3>AURA</h3>
+            <h3>몽글</h3>
+          </div>
+          <div
+            class="projectCard"
+            id="project2"
+            data-aos="flip-right"
+            data-aos-delay="150"
+          >
+            <img src="./img/project2.png" alt="두번째 프로젝트" class="two" />
+            <div class="info">
+              <h2>AURA</h2>
+              <p>[대학 연합 중앙해커톤]<br />기한: 2026.7 ~ 2026.9</p>
+              <p>: AI 비스포크 인터랙티브 미러 & O2O 플랫폼</p>
             </div>
-            <div class="projectCard" id="project3" data-aos="flip-right" data-aos-delay="300">
-                <img src="./img/project3.png" alt="세번째 프로젝트" class="three">
-                <div class="info">
-                    <h2>DUTCH-TRIP</h2>
-                    <p>[첫 프로젝트]<br>기한: 2026.4 ~ 2026.6</p>
-                    <p>: 여행 일정 관리 및 간편 정산 프로그램</p>
-                </div>
-                <h3>Dutch-Trip</h3>
+            <h3>AURA</h3>
+          </div>
+          <div
+            class="projectCard"
+            id="project3"
+            data-aos="flip-right"
+            data-aos-delay="300"
+          >
+            <img src="./img/project3.png" alt="세번째 프로젝트" class="three" />
+            <div class="info">
+              <h2>DUTCH-TRIP</h2>
+              <p>[첫 프로젝트]<br />기한: 2026.4 ~ 2026.6</p>
+              <p>: 여행 일정 관리 및 간편 정산 프로그램</p>
             </div>
-            <div class="projectCard" id="project4" data-aos="flip-right" data-aos-delay="450">
-                <img src="./img/project4.png" alt="네번째 프로젝트" class="four">
-                <div class="info">
-                    <h2>RE:PILL</h2>
-                    <p>[두유톤]<br>기한: 2026.5 ~ 2026.6</p>
-                    <p>: AI 알약 스캔을 통한 오남용 방지 및 폐기 의약품 감소 유도 서비스</p>
-                </div>
-                <h3>RE:PILL</h3>
+            <h3>Dutch-Trip</h3>
+          </div>
+          <div
+            class="projectCard"
+            id="project4"
+            data-aos="flip-right"
+            data-aos-delay="450"
+          >
+            <img src="./img/project4.png" alt="네번째 프로젝트" class="four" />
+            <div class="info">
+              <h2>RE:PILL</h2>
+              <p>[두유톤]<br />기한: 2026.5 ~ 2026.6</p>
+              <p>
+                : AI 알약 스캔을 통한 오남용 방지 및 폐기 의약품 감소 유도
+                서비스
+              </p>
             </div>
-             <div class="projectCard" id="project5" data-aos="flip-right" data-aos-delay="600">
-                <img src="./img/project5.png" alt="다섯번째 프로젝트" class="five">
-                <div class="info">
-                    <h2>Seon-yul</h2>
-                    <p>[서울여대 연합 해커톤]<br>기한: 2026.5 ~ 2026.6</p>
-                    <p>: 서울의 명소들을 여행하며 장소에 어울리는 음악을 추천, 
-                        기록하고 소통하는 감성 중심의 위치 기반 음악 여행 플랫폼
-                    </p>
-                </div>
-                <h3>Seon-yul</h3>
+            <h3>RE:PILL</h3>
+          </div>
+          <div
+            class="projectCard"
+            id="project5"
+            data-aos="flip-right"
+            data-aos-delay="600"
+          >
+            <img
+              src="./img/project5.png"
+              alt="다섯번째 프로젝트"
+              class="five"
+            />
+            <div class="info">
+              <h2>Seon-yul</h2>
+              <p>[서울여대 연합 해커톤]<br />기한: 2026.5 ~ 2026.6</p>
+              <p>
+                : 서울의 명소들을 여행하며 장소에 어울리는 음악을 추천, 기록하고
+                소통하는 감성 중심의 위치 기반 음악 여행 플랫폼
+              </p>
             </div>
+            <h3>Seon-yul</h3>
+          </div>
         </div>
-    </div>
-    <div class="Contact" id="contact">
+      </section>
+
+      <section class="Contact" id="contact">
+        <span class="talk">꽥! 연락처에요</span>
         <h2 class="sectionTitle">Contact</h2>
-        <div>jiyoung05317@gmail.com</div>
-        <div>@jysray_0</div>
+        <div><a href="mailto:jiyoung05317@gmail.com">jiyoung05317@gmail.com</a></div>
+        <div><a href="https://www.instagram.com/jysray_0" target="_blank">@jysray_0</a></div>
+      </section>
     </div>
-    <footer></footer>
-</body>
+
+      <div class="duckWrap" id="duckWrap">
+        <img src="./img/duck.png" alt="오리" class="duck">
+      </div>
+    </main>
+    <footer>@ 2026 박지영</footer>
+  </body>
 </html>

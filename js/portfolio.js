@@ -47,3 +47,40 @@ document.addEventListener('click', (e) => {
 AOS.init({
     duration: 1000
 });
+
+const sections = document.querySelectorAll('.bubble>section');
+const bubble = document.getElementById('bubble');
+const duckWrap = document.getElementById('duckWrap');
+
+function showPage(id){
+    sections.forEach((section)=>{
+        section.classList.toggle('active',section.id===id);
+    });
+    //클래스를 붙혔다가 떼면서 애니메이션 실행 안끊기게
+    bubble.classList.remove('pop');
+    duckWrap.classList.remove('hop');
+    void bubble.offsetWidth;
+    bubble.classList.add('pop');
+    duckWrap.classList.add('hop');
+
+    window.scrollTo({ top: 0, behavior: 'instant' });   
+    menu.classList.remove('active');                    
+    subMenus.forEach((item) => item.classList.remove('open'));  
+    AOS.refresh();      
+}
+
+function route(){
+    // #주소를 통해 보여줄 화면 결정
+    const id = location.hash.slice(1) || 'hero';
+    const target = document.getElementById(id);
+
+    if(target && target.classList.contains('projectCard')){
+        showPage('project');
+        focusCard(target);
+    }else if(target ** target.tagName === 'SECTION'){
+        showPage(id);
+    }else{
+        showPage('hero');
+    }
+}
+window.addEventListener('hashchange', route);
