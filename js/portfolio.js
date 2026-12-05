@@ -69,6 +69,12 @@ function showPage(id){
     AOS.refresh();      
 }
 
+function focusCard(card){
+    setTimeout(()=>{
+         card.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    },100);
+}
+
 function route(){
     // #주소를 통해 보여줄 화면 결정
     const id = location.hash.slice(1) || 'hero';
@@ -77,10 +83,12 @@ function route(){
     if(target && target.classList.contains('projectCard')){
         showPage('project');
         focusCard(target);
-    }else if(target ** target.tagName === 'SECTION'){
+    }else if(target && target.tagName === 'SECTION'){
         showPage(id);
     }else{
         showPage('hero');
     }
 }
 window.addEventListener('hashchange', route);
+
+route();

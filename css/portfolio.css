@@ -1,6 +1,5 @@
 body{ 
     margin: 0;
-    padding-top: 80px;
     word-break: keep-all;
     background-image: url('../img/pond.png');
     /*- attachment: fixed를 통해 스크롤 해도 배경 고정
@@ -96,6 +95,7 @@ img{
     gap: 8px;
     font-size: 20px;
     text-decoration: none;
+    color: black;
 }
 
 .logo img{
@@ -124,28 +124,12 @@ img{
 .menu a{
     text-decoration: none;
     font-size: 16px;
+    color: black;
 }
 
 .menu a:hover{
     color: #9CB080;
 }
-
-.main >section{
-    display: none;
-    padding: 40px 0;
-    box-sizing: border-box;
-}
-
-.main >section.active{
-    display: block;
-    animation: pageIn 0.5s;
-}
-
-@keyframes pageIn {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
 
 .stage{
     display: flex;
@@ -160,10 +144,21 @@ img{
     width: 100%;
     max-width: 760px;
     box-sizing: border-box;
+    background-color: white;
+    padding: 34px 38px;
+    box-shadow: 0 -6px 0 0 #1B2A3A, 0 6px 0 0 #1B2A3A, -6px 0 0 0 #1B2A3A, 6px 0 0 0 #1B2A3A;  
 }
 
 .bubble.pop{
-    animation: pop 0.4s cubic-bezier(.2,1.6,.4.1);
+    animation: pop 0.4s cubic-bezier(.2,1.6,.4,1);
+}
+
+.bubble > section{
+    display: none;
+}
+
+.bubble > section.active{
+    display: block;
 }
 
 @keyframes pop {
@@ -179,11 +174,25 @@ img{
     border-right: 28px solid transparent;
 }
 
+.tail::after{
+    content:'';
+    position: absolute;
+    top:-28px;
+    left: 6px;
+    border-top: 14px solid white;
+    border-right: 14px solid transparent;
+}
 .duck{
     display: block;
     width: 156px;
-    scale: -1.1;
+    scale: -1 1;
     animation: float 1s ease-in-out infinite alternate;
+}
+
+.duckWrap{
+    position: fixed;
+    left: 16%;
+    bottom: 14%;
 }
 
 @keyframes float {
@@ -193,42 +202,40 @@ img{
 
 .Hero{
     width: 100%;
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    background-image: 
-    linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),
-    url('../img/bg.png');
-    background-size: cover;
 }
 
-.HeroText{
+
+.talk{
     display: inline-block;
-    text-align: center;
-    justify-content: center;
-    margin-top:150px;
-    color:white;
+    margin-bottom: 10px;
+    color: #3E6FB8;
+    padding: 4px 10px;
+    background-color: #EAF2FB;
+    font-size: 13px;
+    font-weight: 700;
 }
-
 .intro{
-    display: inline-block;
-    vertical-align: middle;
-    text-align: left;
-    margin-left: 20px ;
+    display: block;
 }
 
-.About{
-    height: 700px;
-    display:flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+.btn{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.pbtn{
+    padding: 10px 18px;
+    background-color: #3E6FB8;
+    color: white;
+    text-decoration: none;
 }
 
 .AboutBox{    
     display: flex;
-    justify-content: center;
-    align-items: center;
+    align-items: flex-start;
+    gap: 28px;
 }
 
 .box1{
@@ -244,109 +251,81 @@ img{
 
 .box1 p{
     line-height: 1.6;
-    margin: 0 0 16px;
-    font-size: 20px;
-    font-weight: 600;
-    word-break: keep-all;
-    color: #1F2A1F;
+    margin: 0 0 12px;
+    font-size: 16px;
 }
 
 .box1 strong{
-    font-weight: 700;
-    background-color: rgba(225,225,225,0.3);
-    border-radius: 5px;
+    padding: 0 4px;
+    background-color: #DCEBFA;
 }
 
 .box2>div{
     font-weight: 600;
     margin-top: 10px;
+    font-size: 13px;
 }
 
-.Skills{
-    height: 600px;
-    scroll-margin-top: 200px;
+.box2{
+    flex-shrink: 0;
+    text-align: center;
 }
-
 .tool{
     display:flex;
-    justify-content: center;
-    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
 }
 
 .box3_1, .box3_2, .box3_3{
-    display: inline-block;
-    height: 300px;
-    width: 300px;
-    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
-    border-radius: 30px;
-    margin-right: 40px;
+    flex: 1;
+    min-width: 170px;
+    padding: 18px;
     text-align: center;
-    font-size: 20px;
+    font-size: 16px;
+    background-color: #F3F8FD;
+    border: 4px solid #1B2A3A;
     font-weight: 600;
-    padding-top: 35px;
     box-sizing: border-box;
 }
 
-.box3_1>img{
-    width:300px;
-    margin-top: 30px;
-}
-
-.box3_2>img{
+.box3_1>img, .box3_2>img, .box3_3>img{
     display: block;
-    width:140px;
-    margin: 50px auto;
-}
-
-.box3_3>img{
-    display: block;
-    width:360px;
-    margin-left: -30px;
-    margin-top: 10px;
+    height: 70px;
+    width: auto;
+    max-width: 90%;
+    object-fit: contain;
+    margin: 12px auto 0;
 }
 
 .my{
-    height: 300px;
-    width: auto;
-    border-radius: 30px;
-    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+    display: block;
+    height: 220px;
+    width: 180px;
+    border: 4px solid #1B2A3A;
+    object-fit: cover;
 }
 
 .dark{
-    background: #1e1e1e;
-    color: #fff;    
+    background-image: linear-gradient(rgba(4,12,34,0.55), rgba(4,12,34,0.55)), url('../img/pond.png');
 }
 
 .sectionTitle{
-    font-size: 30px;
-    text-align: center;
-    margin-bottom: 40px;
+    font-size: 28px;
+    margin: 0 0 20px;
 }
-
-.Projects{
-    height: 880px;
-    background-color: #2F3A2F;
-    padding-top: 20px;
-    scroll-margin-top: 60px;
-}
-
-.Projects>.sectionTitle{color: white;}
 
 .projectList{
     display: flex;
-    gap: 80px;
+    gap: 18px;
     overflow-x: auto;
     padding: 20px 5%;
-    scroll-padding: 0 5%;
     scroll-snap-type: x mandatory;
-    scrollbar-width: none;
 }
 
 .projectCard{
     flex-shrink: 0;
-    width: 280px;
-    scroll-snap-align: start;
-    color:white;
+    width: 170px;
+    scroll-snap-align: center;
     text-align: center;
     position: relative;
     cursor: pointer;
@@ -354,18 +333,26 @@ img{
 
 .projectCard img{
     width: 100%;
-    height: 600px;
+    height: 250px;
     object-fit: cover;
     object-position: top;
-    border-radius:  16px;
+    border: 4px solid #1B2A3A;
     display: block;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.65);
     transition: transform 0.8s;
 }
 
 .Projects h3{
-    color:white;
+    color:#5B6B7B;
+    font-family: 400;
+    font-size: 13px;
     text-align: center;
+}
+
+.projectCard h3{
+    margin: 12px 0 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1f2a1f;
 }
 
 .info{
@@ -373,31 +360,40 @@ img{
     top:0;
     left: 0;
     width: 100%;
-    height: 600px;
-    border-radius: 16px;
-    padding: 30px;
+    height: 250px;
+    overflow-y: auto;
+    padding: 14px;
     box-sizing: border-box;
     text-align: left;
     opacity: 0;
     transition: opacity 0.5s;
-    background-color: #618764;
+    background-color: #1B2A3A;
+    color: white;
 }
 
+.info h2{
+    margin: 0 0 6px;
+    font-size: 15px;
+}
+
+.info p{
+    margin: 0 0 6px;
+    font-size: 12.5px;
+    line-height: 1.6;
+}
 .projectCard.open .info{
     opacity: 1;
 }
 
-.Contact{
-    display: flex;
-    gap: 50px;
-    justify-content: center;
-    align-items: center;
-    height: 100px;
-}
 
 .Contact>div{
+    margin-bottom: 14px;
     font-weight: 500;
     font-size: 18px;
+}
+
+.Contact a{
+    color: #1B2A3A;
 }
 
 .sub.open .submenu{
@@ -413,9 +409,11 @@ img{
     position: absolute;
     top: 100%;
     left: 50%;
+    border: 4px solid #1B2A3A; 
+    width: max-content;
     background-color: white;
     color:gray;
-    padding: 20px;
+    padding: 6px;
     box-sizing: border-box;
     gap: 15px;
     list-style: none;
@@ -426,12 +424,31 @@ img{
     display: block;
     font-size: 14px;
     font-weight: 500;
+    padding: 7px 14px;
+    white-space: nowrap;
 }
 
 .menu .submenu li:not(:last-child){
     border-bottom: 1px solid rgba(175, 175, 175, 1);
 }
 
+footer{
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.intro h2{
+    font-size: 46px;
+    margin: 0 0 18px;
+}
+
+.intro h3{
+    font-size: 16px;
+    font-weight: 400;
+    line-height:  1.8;
+    margin: 0;
+}
 @media (max-width: 768px){
     .projectCard{
         width: 80%;                
