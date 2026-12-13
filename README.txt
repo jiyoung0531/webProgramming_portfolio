@@ -10,6 +10,7 @@ https://github.com/jiyoung0531/webProgramming_portfolio
    linear-gradient(rgba(255,255,255,0.2),rgba(255,255,255,0.2)),
 - .menu .submenu li:not(:last-child)
 - AOS 라이브러리 사용 --> <div data-aos="flip-right"></div>
+- font-awsome 사용 --> 깃허브, 메일 등 아이콘
 
 [3. 이미지]
 - 오리 (duck.png) : 클로드로 생성한 픽셀 이미지

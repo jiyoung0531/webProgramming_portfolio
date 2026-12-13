@@ -51,27 +51,31 @@ AOS.init({
 const sections = document.querySelectorAll('.bubble>section');
 const bubble = document.getElementById('bubble');
 const duckWrap = document.getElementById('duckWrap');
+const duckSound = document.getElementById('duckSound');
 
 function showPage(id){
     sections.forEach((section)=>{
         section.classList.toggle('active',section.id===id);
     });
+    bubble.classList.toggle('no', id=== 'project');
+    AOS.refresh();    
     //클래스를 붙혔다가 떼면서 애니메이션 실행 안끊기게
     bubble.classList.remove('pop');
     duckWrap.classList.remove('hop');
+    duckSound.classList.remove('quack');
     void bubble.offsetWidth;
     bubble.classList.add('pop');
     duckWrap.classList.add('hop');
+    duckSound.classList.add('quack');
 
     window.scrollTo({ top: 0, behavior: 'instant' });   
     menu.classList.remove('active');                    
-    subMenus.forEach((item) => item.classList.remove('open'));  
-    AOS.refresh();      
+    subMenus.forEach((item) => item.classList.remove('open'));    
 }
 
 function focusCard(card){
     setTimeout(()=>{
-         card.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+         card.scrollIntoView({ behavior: 'smooth', block: 'center' });
     },100);
 }
 
