@@ -24,4 +24,4 @@ https://github.com/jiyoung0531/webProgramming_portfolio
 
 학번: 2024100796
 이름: 박지영
-날짜: 2026 . 11. 30
+날짜: 2026 . 12. 13
