@@ -605,4 +605,10 @@ footer{
     .dark .hamburger span{
        background-color: white !important;
     }
+    .Projects h3{
+        line-height: 1.5;
+        height: auto;
+        word-break: keep-all;
+        font-size: 16px;
+    }
 }
