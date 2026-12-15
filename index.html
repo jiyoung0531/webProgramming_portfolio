@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="./css/portfolio.css" />
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
     <script src="./js/portfolio.js" defer></script>
+    <!--Font Awesome: 아이콘 라이브러리 사용-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" />
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
   </head>
@@ -15,7 +16,10 @@
     <img src="./img/leaf.png" alt="연잎" class="leaf leaf2" />
     <img src="./img/leaf.png" alt="연잎" class="leaf leaf3" />
     <img src="./img/leaf.png" alt="연잎" class="leaf leaf4" />
-
+    <img src="./img/star.png" alt="별" class="leaf star1"/>
+    <img src="./img/star.png" alt="별" class="leaf star2"/>
+    <img src="./img/star.png" alt="별" class="leaf star3"/>
+    <img src="./img/star.png" alt="별" class="leaf star4"/>
     <header>
       <nav class="navbar">
         <a href="#hero" class="logo"
@@ -37,7 +41,7 @@
             </ul>
           </li>
           <li><a href="#contact" data-page="contact">Contact</a></li>
-          <li><button id="mode">다크모드</button></li>
+          <li><button id="mode"><i class="fa-solid fa-moon"></i> DARK MODE</button></li>
         </ul>
         <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
           <span></span>
@@ -116,6 +120,7 @@
         <h3>아래로 스크롤 해 더 다양한 작품들을 만나볼 수 있습니다</h3>
         <h3>카드를 눌러 프로젝트 설명을 확인해 보세요</h3>
         <div class="projectList">
+          <!--data-aos="fade-up": 스크롤해서 화면에 들어오면 아래에서 위로 나타남-->
           <div class="projectCard" id="project1" data-aos="fade-up">
             <img src="./img/project1.png" alt="첫번째 프로젝트" class="one" />
             <div class="info">

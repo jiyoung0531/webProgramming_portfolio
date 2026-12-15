@@ -2,9 +2,9 @@ const btn = document.querySelector('#mode');
  btn.addEventListener('click',()=>{
     document.body.classList.toggle('dark');
     if(document.body.classList.contains('dark')){
-        btn.textContent ="라이트 모드";
+        btn.innerHTML ='<i class="fa-regular fa-sun"></i>LIGHT MODE';
     }else{
-        btn.textContent ="다크 모드";
+        btn.innerHTML ='<i class="fa-solid fa-moon"></i>DARK MODE';
     }
 });
 
@@ -47,6 +47,7 @@ document.addEventListener('click', (e) => {
 AOS.init({
     duration: 1000
 });
+
 
 const sections = document.querySelectorAll('.bubble>section');
 const bubble = document.getElementById('bubble');
